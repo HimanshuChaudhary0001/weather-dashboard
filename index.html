@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>🌤 Weather Dashboard</h1>
+
+<p>Live Weather Forecast using OpenWeather API</p>
+
+</header>
+
+<div class="search">
+
+<input
+type="text"
+id="city"
+placeholder="Enter City Name">
+
+<button id="searchBtn">
+
+🔍 Search
+
+</button>
+
+</div>
+
+<div class="quick-cities">
+
+<h3>🔥 Popular Cities</h3>
+
+<div class="city-buttons">
+
+<button class="city-btn">Delhi</button>
+
+<button class="city-btn">Mumbai</button>
+
+<button class="city-btn">Bulandshahr</button>
+
+<button class="city-btn">Hapur</button>
+
+<button class="city-btn">Meerut</button>
+
+<button class="city-btn">Noida</button>
+
+<button class="city-btn">Ghaziabad</button>
+
+<button class="city-btn">Agra</button>
+
+<button class="city-btn">Lucknow</button>
+
+<button class="city-btn">Jaipur</button>
+
+<button class="city-btn">Kanpur</button>
+
+<button class="city-btn">Varanasi</button>
+
+</div>
+
+</div>
+
+<div class="dropdown-section">
+
+<h3>📍 Search by State & City</h3>
+
+<select id="state">
+
+<option>Choose State</option>
+
+<option>Uttar Pradesh</option>
+
+<option>Delhi</option>
+
+<option>Haryana</option>
+
+<option>Rajasthan</option>
+
+<option>Maharashtra</option>
+
+</select>
+
+<select id="district">
+
+<option>Choose City</option>
+
+<option>Bulandshahr</option>
+
+<option>Hapur</option>
+
+<option>Meerut</option>
+
+<option>Ghaziabad</option>
+
+<option>Noida</option>
+
+<option>Agra</option>
+
+<option>Lucknow</option>
+
+<option>Kanpur</option>
+
+<option>Varanasi</option>
+
+<option>Prayagraj</option>
+
+</select>
+
+<button id="findWeather">
+
+Get Weather
+
+</button>
+
+</div>
+<div class="weather-card">
+
+<div class="weather-top">
+
+<h2 id="cityName">
+
+Search Any City
+
+</h2>
+
+<div class="icon">
+
+🌤️
+
+</div>
+
+<h1 id="temp">
+
+--
+
+</h1>
+
+<p id="condition">
+
+Weather Condition
+
+</p>
+
+</div>
+
+<div class="weather-details">
+
+<div class="box">
+
+🌡️
+
+<h3 id="feelsLike">
+
+--
+
+</h3>
+
+<p>Feels Like</p>
+
+</div>
+
+<div class="box">
+
+💧
+
+<h3 id="humidity">
+
+--
+
+</h3>
+
+<p>Humidity</p>
+
+</div>
+
+<div class="box">
+
+🌬️
+
+<h3 id="wind">
+
+--
+
+</h3>
+
+<p>Wind Speed</p>
+
+</div>
+
+<div class="box">
+
+👀
+
+<h3 id="visibility">
+
+--
+
+</h3>
+
+<p>Visibility</p>
+
+</div>
+
+<div class="box">
+
+📈
+
+<h3 id="maxTemp">
+
+--
+
+</h3>
+
+<p>Maximum Temp</p>
+
+</div>
+
+<div class="box">
+
+📉
+
+<h3 id="minTemp">
+
+--
+
+</h3>
+
+<p>Minimum Temp</p>
+
+</div>
+
+<div class="box">
+
+🌅
+
+<h3 id="sunrise">
+
+--
+
+</h3>
+
+<p>Sunrise</p>
+
+</div>
+
+<div class="box">
+
+🌇
+
+<h3 id="sunset">
+
+--
+
+</h3>
+
+<p>Sunset</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="extra-section">
+
+<h3>⭐ Favourite Cities</h3>
+
+<div class="fav-cities">
+
+<button class="fav-btn">Delhi</button>
+
+<button class="fav-btn">Mumbai</button>
+
+<button class="fav-btn">Bulandshahr</button>
+
+<button class="fav-btn">Hapur</button>
+
+<button class="fav-btn">Lucknow</button>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<p>
+Designed & Developed by
+<span class="developer-name">Himanshu Chaudhary ❤️</span>
+</p>
+
+<div class="footer-line"></div>
+
+<p class="footer-text">
+🌤 Weather Dashboard | OpenWeather API
+</p>
+
+</footer>
+
+</div>
+
+<script src="weather.js"></script>
+
+</body>
+
+</html>

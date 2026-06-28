@@ -1,0 +1,605 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:flex-start;
+
+padding:35px;
+
+background:linear-gradient(-45deg,#0f172a,#1e3a8a,#2563eb,#0ea5e9);
+
+background-size:400% 400%;
+
+animation:bgAnimation 15s ease infinite;
+
+color:#fff;
+
+}
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.container{
+
+width:95%;
+
+max-width:1350px;
+
+padding:35px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.10);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:0 25px 60px rgba(0,0,0,.45);
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+text-align:center;
+
+margin-bottom:35px;
+
+}
+
+header h1{
+
+font-size:58px;
+
+font-weight:800;
+
+margin-bottom:12px;
+
+letter-spacing:1px;
+
+}
+
+header p{
+
+font-size:22px;
+
+opacity:.85;
+
+}
+
+/* ===========================
+   SEARCH SECTION
+=========================== */
+
+.search{
+
+display:grid;
+
+grid-template-columns:1fr 170px;
+
+gap:18px;
+
+margin-bottom:30px;
+
+}
+
+.search input{
+
+height:62px;
+
+padding:0 22px;
+
+font-size:20px;
+
+border:none;
+
+outline:none;
+
+border-radius:18px;
+
+background:rgba(255,255,255,.95);
+
+color:#111827;
+
+}
+
+.search button{
+
+border:none;
+
+cursor:pointer;
+
+border-radius:18px;
+
+font-size:19px;
+
+font-weight:600;
+
+background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+
+color:#fff;
+
+transition:.35s;
+
+}
+
+.search button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 12px 25px rgba(59,130,246,.45);
+
+}
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+
+.quick-cities h3,
+.dropdown-section h3,
+.extra-section h3{
+
+margin:25px 0 18px;
+
+font-size:28px;
+
+font-weight:700;
+
+}
+
+/* ===========================
+   CITY BUTTONS
+=========================== */
+
+.city-buttons,
+.fav-cities{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+}
+
+.city-btn,
+.fav-btn{
+
+padding:12px 24px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:30px;
+
+font-size:16px;
+
+font-weight:600;
+
+color:#fff;
+
+background:rgba(255,255,255,.12);
+
+border:1px solid rgba(255,255,255,.15);
+
+transition:.35s;
+
+}
+
+.city-btn:hover,
+.fav-btn:hover{
+
+background:#fff;
+
+color:#2563eb;
+
+transform:translateY(-4px);
+
+}
+
+/* ===========================
+   DROPDOWN
+=========================== */
+
+.dropdown-section{
+
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:1fr 1fr 220px;
+
+gap:18px;
+
+align-items:center;
+
+}
+
+.dropdown-section h3{
+
+grid-column:1/-1;
+
+margin-bottom:5px;
+
+}
+
+.dropdown-section select{
+
+height:60px;
+
+padding:0 18px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:16px;
+
+outline:none;
+
+background:#fff;
+
+}
+
+#findWeather{
+
+height:60px;
+
+border:none;
+
+border-radius:16px;
+
+cursor:pointer;
+
+font-size:19px;
+
+font-weight:700;
+
+color:#fff;
+
+background:linear-gradient(135deg,#22c55e,#16a34a);
+
+transition:.35s;
+
+}
+
+#findWeather:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 25px rgba(34,197,94,.45);
+
+}
+/* ===========================
+   WEATHER CARD
+=========================== */
+
+.weather-card{
+
+margin-top:35px;
+
+padding:30px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.weather-top{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+.weather-top h2{
+
+font-size:34px;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.icon{
+
+font-size:90px;
+
+margin:20px 0;
+
+animation:floatIcon 3s ease-in-out infinite;
+
+}
+
+@keyframes floatIcon{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+100%{transform:translateY(0);}
+
+}
+
+#temp{
+
+font-size:80px;
+
+font-weight:800;
+
+margin-bottom:10px;
+
+}
+
+#condition{
+
+font-size:22px;
+
+opacity:.9;
+
+}
+
+/* ===========================
+   WEATHER INFO CARDS
+=========================== */
+
+.weather-details{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:20px;
+
+margin-top:35px;
+
+}
+
+.box{
+
+padding:22px;
+
+border-radius:20px;
+
+text-align:center;
+
+background:rgba(255,255,255,.12);
+
+border:1px solid rgba(255,255,255,.15);
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.box:hover{
+
+transform:translateY(-8px);
+
+background:rgba(255,255,255,.22);
+
+box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+}
+
+.box h3{
+
+font-size:28px;
+
+margin:12px 0;
+
+font-weight:700;
+
+}
+
+.box p{
+
+font-size:15px;
+
+opacity:.9;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+margin-top:45px;
+
+padding:25px;
+
+text-align:center;
+
+border-top:1px solid rgba(255,255,255,.15);
+
+}
+
+.developer-name{
+
+color:#ff5e8a;
+
+font-size:22px;
+
+font-weight:700;
+
+text-shadow:0 0 15px rgba(255,94,138,.6);
+
+}
+
+.footer-line{
+
+width:180px;
+
+height:4px;
+
+margin:18px auto;
+
+border-radius:30px;
+
+background:linear-gradient(90deg,#3b82f6,#8b5cf6,#ff5e8a);
+
+}
+
+.footer-text{
+
+margin-top:12px;
+
+font-size:16px;
+
+color:#e5e7eb;
+
+letter-spacing:1px;
+
+}
+
+/* ===========================
+   ACTIVE BUTTON
+=========================== */
+
+.active-city{
+
+background:#ffffff !important;
+
+color:#2563eb !important;
+
+font-weight:700;
+
+transform:scale(1.08);
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+.weather-details{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.dropdown-section{
+
+grid-template-columns:1fr;
+
+}
+
+.search{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:650px){
+
+body{
+
+padding:15px;
+
+}
+
+.container{
+
+padding:20px;
+
+}
+
+header h1{
+
+font-size:36px;
+
+}
+
+header p{
+
+font-size:17px;
+
+}
+
+.weather-details{
+
+grid-template-columns:1fr;
+
+}
+
+#temp{
+
+font-size:55px;
+
+}
+
+.icon{
+
+font-size:70px;
+
+}
+
+.city-buttons,
+.fav-cities{
+
+justify-content:center;
+
+}
+
+}
